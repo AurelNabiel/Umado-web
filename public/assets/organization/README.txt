@@ -1,12 +1,9 @@
-Taruh foto pengurus UMADO di folder ini.
-Contoh nama file:
-- ketua.jpg
-- wakil-ketua.jpg
-- sekretaris.jpg
-- bendahara.jpg
-- koordinator-kasei.jpg
-- koordinator-manga.jpg
-- koordinator-dance-cover.jpg
-
-Kemudian ubah properti `photo` di src/app/organization/page.tsx, contoh:
-photo: "/assets/organization/ketua.jpg"
+1. Lomba osaka season league #vol 4 2024 (SMA Yadika 13, Tambun)
+2. PKKMB 2024 (unsada)
+3. Kurabu shoukai 2024 (unsada)
+4. Elementum 2024 (unsada)
+5. Omoide 2024 (unsada)
+6. Elementum 2025 (unsada)
+7. PKKMB 2025 (unsada)
+8. KLBB Pesta Budaya 2025 (Unsada)
+9. Happyoukai 2025 (unsada)

@@ -10,7 +10,7 @@ export const divisions = [
     japanese: "カセイ",
     description:
       "Divisi song cover & dubbing yang menjadi ruang bagi anggota untuk berkembang dalam vokal dan voice acting.",
-    lead: "Dika Apriadi",
+    lead: "Kanaya Dwi Muthia",
     mascotName: "Otoha",
     icon: Mic2,
     image:
@@ -23,7 +23,7 @@ export const divisions = [
     japanese: "マンガ",
     description:
       "Divisi ilustrasi dan manga untuk komikus, illustrator, serta anggota yang tertarik pada visual gambar.",
-    lead: "Raihan Majid",
+    lead: "Talitha Atha Zahira",
     mascotName: "Iroha",
     icon: BookOpenText,
     image:

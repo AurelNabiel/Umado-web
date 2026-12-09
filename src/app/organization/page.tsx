@@ -13,19 +13,19 @@ type Member = {
 };
 
 const chairman: Member = {
-  name: "Emil Qinthara Hakim",
+  name: "Aurelio Nabiel Rizqullah",
   role: "Ketua UMADO",
   photo: "/assets/umachan.png",
 };
 
 const executiveBoard: Member[] = [
-  {
-    name: "Aurelio Nabiel Rizqullah",
-    role: "Wakil Ketua",
-    photo: "/assets/umachan2.png",
+   {
+    name: "Rivaldo Alexander Khan",
+    role: "Humas",
+    photo: "/assets/umachan3.png",
   },
   {
-    name: "Fajar Ramadan",
+    name: "Maru",
     role: "Sekretaris",
     photo: "/assets/umachan3.png",
   },
@@ -38,13 +38,13 @@ const executiveBoard: Member[] = [
 
 const divisionCoordinators: Member[] = [
   {
-    name: "Dika Apriadi",
+    name: "Kanaya Dwi Muthia",
     role: "Koordinator",
     division: "Kasei",
     photo: "/assets/umachan2.png",
   },
   {
-    name: "Raihan Majid",
+    name: "Talitha Atha Zahira",
     role: "Koordinator",
     division: "Manga",
     photo: "/assets/umachan3.png",
