@@ -15,14 +15,14 @@ type Member = {
 const chairman: Member = {
   name: "Aurelio Nabiel Rizqullah",
   role: "Ketua UMADO",
-  photo: "/assets/umachan.png",
+  photo: "/assets/umachan.png2",
 };
 
 const executiveBoard: Member[] = [
    {
     name: "Rivaldo Alexander Khan",
     role: "Humas",
-    photo: "/assets/umachan3.png",
+    photo: "/assets/umachan2.png",
   },
   {
     name: "Maru",
@@ -32,7 +32,7 @@ const executiveBoard: Member[] = [
   {
     name: "Fawwaz Sathria Putra",
     role: "Bendahara",
-    photo: "/assets/umachan.png",
+    photo: "/assets/umachan2.png",
   },
 ];
 
@@ -47,13 +47,13 @@ const divisionCoordinators: Member[] = [
     name: "Talitha Atha Zahira",
     role: "Koordinator",
     division: "Manga",
-    photo: "/assets/umachan3.png",
+    photo: "/assets/umachan.png",
   },
   {
     name: "Permata Atqia",
     role: "Koordinator",
     division: "Dance Cover",
-    photo: "/assets/umachan.png",
+    photo: "/assets/umachan3.png",
   },
 ];
 
