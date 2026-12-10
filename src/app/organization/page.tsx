@@ -15,7 +15,7 @@ type Member = {
 const chairman: Member = {
   name: "Aurelio Nabiel Rizqullah",
   role: "Ketua UMADO",
-  photo: "/assets/umachan.png2",
+  photo: "/assets/umachan2.png",
 };
 
 const executiveBoard: Member[] = [
