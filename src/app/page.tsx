@@ -7,16 +7,28 @@ import { divisions } from "@/lib/data";
 import TcgBubble from "@/components/TcgBubble";
 import SecretVisualNovelImage from "@/components/SecretVisualNovelImage";
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "UMADO",
+  alternateName: "UMADO Unsada",
+  url: "https://umado.site/",
+};
+
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
       <section className="relative overflow-hidden bg-gradient-to-br from-white via-sky-50 to-orange-50 pt-24 sm:pt-28 lg:min-h-[94vh] torii-ring">
         <div className="absolute inset-0 japanese-grid opacity-70" />
         <div className="absolute bottom-0 left-0 h-44 w-full wave-pattern opacity-60" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-4 py-10 sm:gap-10 sm:px-5 sm:py-12 lg:min-h-[82vh] lg:grid-cols-[1.05fr_.95fr] lg:gap-12 lg:px-8">
           <Reveal>
             <div className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-sky-200 bg-white/80 px-3 py-2 text-[10px] font-black uppercase tracking-[.12em] sm:px-4 sm:text-xs sm:tracking-[.18em] text-umado-blue shadow-sm">
-              <Sparkles className="h-4 w-4" /> Organisasi kreatif Unsada 
+              <Sparkles className="h-4 w-4" /> Organisasi kreatif Unsada
             </div>
             <h1 className="max-w-3xl break-words text-4xl font-black leading-[1] tracking-tight text-umado-navy sm:text-5xl md:text-6xl lg:text-[78px]">
               Berkarya. <span className="text-umado-blue">Berbudaya.</span>
@@ -52,7 +64,9 @@ export default function HomePage() {
                   key={b}
                   className="rounded-2xl border border-white bg-white/75 p-3 sm:p-4 shadow-sm backdrop-blur"
                 >
-                  <div className="text-xl font-black text-umado-navy sm:text-2xl">{a}</div>
+                  <div className="text-xl font-black text-umado-navy sm:text-2xl">
+                    {a}
+                  </div>
                   <div className="text-xs font-semibold text-slate-500">
                     {b}
                   </div>

@@ -6,6 +6,8 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://umado.site"),
+  applicationName: "UMADO",
   title: { default: "UMADO - Organisasi kreatif Unsada", template: "%s | UMADO" },
   description: "Organization profile UMADO, komunitas kreatif bertema Jepang dengan divisi Kasei, Manga, dan Dance Cover.",
   keywords: ["UMADO", "Organisasi kreatif Unsada", "Manga", "Song Cover", "Dubbing", "Dance Cover"],
@@ -15,7 +17,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: "UMADO - Organisasi kreatif Unsada",
     description: "Organisasi kreatif Unsada",
-    type: "website"
+    siteName: "UMADO",
+    url: "/",
+    locale: "id_ID",
+    type: "website",
   }
 };
 
